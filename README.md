@@ -43,6 +43,14 @@ Incident-management REST API with severity-based SLAs, DRI ownership, activity h
 
 [Repository](https://github.com/sajuu730/production-support-intelligence)
 
+## Project verification
+
+- [Guardian CI runs](https://github.com/sajuu730/kafka-connect-ops-guardian/actions)
+- [Toolkit CI runs](https://github.com/sajuu730/kafka-connect-toolkit/actions)
+- [Production Support CI runs](https://github.com/sajuu730/production-support-intelligence/actions)
+
+Review the latest completed run and each project's documented limitations before interpreting the demo results.
+
 ## Technical skills
 
 | Area | Technologies |
