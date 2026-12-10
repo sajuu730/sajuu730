@@ -80,3 +80,7 @@ Distributed systems · Event-driven architecture · Resilient integrations · Ba
 ---
 
 *The repositories document implemented behavior, automated test coverage, and known limitations. CI badges reflect the latest workflow status; they are not production-readiness certifications.*
+
+## Reviewing the projects
+
+Use the linked repository documentation and CI history to distinguish implemented behavior from planned improvements. Start with the architecture and configuration before running the local demos.
