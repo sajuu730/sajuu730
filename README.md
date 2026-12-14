@@ -84,3 +84,5 @@ Distributed systems · Event-driven architecture · Resilient integrations · Ba
 ## Reviewing the projects
 
 Use the linked repository documentation and CI history to distinguish implemented behavior from planned improvements. Start with the architecture and configuration before running the local demos.
+
+**Profile maintenance:** Verify project links and ensure profile descriptions distinguish implemented capabilities from planned work.
