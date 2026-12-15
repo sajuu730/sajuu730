@@ -85,4 +85,4 @@ Distributed systems · Event-driven architecture · Resilient integrations · Ba
 
 Use the linked repository documentation and CI history to distinguish implemented behavior from planned improvements. Start with the architecture and configuration before running the local demos.
 
-**Profile maintenance:** Verify project links and ensure profile descriptions distinguish implemented capabilities from planned work.
+**How to verify:** Keep the workload attached to every metric when comparing the featured projects. An HTTP health-probe benchmark, a finite connector transfer and a completed assignment run measure different paths; their rates are not interchangeable.
